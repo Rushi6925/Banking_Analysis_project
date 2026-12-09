@@ -1,0 +1,85 @@
+Banking Analytics – Business Requirements
+
+Your project analysis roadmap
+
+
+1. Customer Analysis
+
+Business objective: Understand the bank's customer base, acquisition and engagement.
+1. How many customers does the bank currently have?
+2. How many new customers were acquired each year?
+3. Which cities contribute the highest number of customers?
+4. What percentage of customers belong to each customer segment (Retail, Premium, Small Business)?
+5. Which age group has the highest number of customers?
+6. How many customers have multiple bank accounts?
+7. Which customers have never opened an account?
+8. What is the average number of accounts per customer?
+9. Which customer segments have the highest average account balance?
+10. Which customers have been with the bank for more than 5 years?
+Business insight: Which customer segments should the bank target for new products?
+
+2. Account Analysis
+
+Business objective: Understand account distribution and deposit performance.
+1. How many accounts does the bank have?
+2. What is the distribution of accounts by account type?
+3. How many accounts are Active, Dormant and Closed?
+4. Which account type has the highest total balance?
+5. Which branches manage the highest number of accounts?
+6. What is the average account balance by account type?
+7. Which customers maintain the highest account balances?
+8. Which branches have the lowest average account balance?
+9. How many accounts were opened each year?
+10. What percentage of total account balances comes from Savings accounts?
+Business insight: Which account types and branches contribute most to the bank's deposit base?
+
+3. Transaction Analysis
+
+Business objective: Understand customer transaction behavior and banking operations.
+1. What is the total transaction value?
+2. What is the total value of successful transactions?
+3. What percentage of transactions failed?
+4. Which transaction channels are most frequently used?
+5. Which transaction types generate the highest transaction value?
+6. What is the monthly transaction volume?
+7. Which month recorded the highest transaction value?
+8. What is the average transaction amount by channel?
+9. Which customers perform the highest number of transactions?
+10. Which customers have the highest successful transaction value?
+11. Which channels have the highest failure rate?
+12. How does transaction volume change year over year?
+13. What percentage of transactions are performed through digital channels?
+14. Which customers have unusually high transaction activity?
+Business insight: Should the bank improve its mobile banking services or ATM network?
+
+4. Branch Performance Analysis
+
+Business objective: Compare branch performance and identify underperforming locations.
+1. How many branches does the bank operate in each city?
+2. Which are the top 10 branches by total account balance?
+3. Which branches have the highest number of customers?
+4. Which branches generate the highest successful transaction value?
+5. Which branches have the highest average account balance?
+6. Which branches have the highest transaction failure rate?
+7. Which branches have the highest number of dormant accounts?
+8. Rank branches by transaction value within each city.
+9. Which branches perform below the bank-wide average?
+10. Which branches have a high customer count but low average account balance?
+Business insight: Which branches need operational improvements?
+
+5. Loan Analysis
+
+Business objective: Understand lending performance and credit exposure.
+1. How many loans has the bank issued?
+2. What is the total loan principal amount?
+3. What is the distribution of loans by loan type?
+4. How many loans are Active, Closed and Defaulted?
+5. Which loan type has the highest total principal?
+6. What is the average loan amount by loan type?
+7. Which branches have the highest loan exposure?
+8. Which customers have multiple loans?
+9. Which customers have active loans and high account balances?
+10. What percentage of loans are defaulted?
+11. Which loan types have the highest default rate?
+12. How does loan issuance change year over year?
+Business insight: Which loan categories should the bank monitor more closely?
