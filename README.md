@@ -1,5 +1,3 @@
-# Banking_Analysis_project
-
 # Banking Analysis Project (PostgreSQL)
 
 ## Project Overview
